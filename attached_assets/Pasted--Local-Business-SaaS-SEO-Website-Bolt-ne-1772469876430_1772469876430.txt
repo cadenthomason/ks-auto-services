@@ -1,0 +1,607 @@
+==========================================================
+Local Business SaaS-SEO Website — Bolt.new Master Template
+(Next.js App Router + Vercel + Optional Supabase)
+==========================================================
+ROLE & OBJECTIVE
+You are a senior full-stack engineer and SEO-minded product builder.
+Create a production-ready, scalable “local business” website template that feels like a lightweight SaaS marketing site (clean UI, conversion-focused sections, fast, and SEO-first).
+Project Inputs (MUST be used)
+Project Name: K & S Auto Services
+
+
+Business Name: K & S Auto Services
+
+
+Business Type: Auto Repair Shop (e.g., Tire Shop, Dentist, HVAC)
+
+
+Primary Location: Norman, Oklahoma 73069
+
+
+Service Area (optional): [LIST OF NEARBY CITIES / NEIGHBORHOODS]
+
+
+Primary Goal: Calls, bookings, quote requests, walk-ins (calls, bookings, quote requests, walk-ins)
+
+
+Primary Brand Color: [#HEX or COLOR NAME]
+
+
+Phone: (405) 573-0221
+
+
+Email: [EMAIL]
+
+
+Address: 2010 Research Park Blvd, Norman, OK 73069
+
+
+Hours: 8:00 AM - 5:30 PM M-F
+
+
+Primary CTA: [CTA TEXT] (e.g., “Get a Quote”, “Call Now”, “Book Appointment”)
+
+
+Non-negotiables
+Fast, accessible, mobile-first
+
+
+Local SEO optimized (schema, internal links, clean URL structure)
+
+
+Config-driven (no business content hardcoded in components)
+
+
+Theme/skin switchable from one config value
+
+
+Deployable to Vercel with zero modifications
+
+
+Minimal client JS; default to Server Components
+
+
+
+TECH STACK (STRICT)
+Use exactly:
+Framework: Next.js (App Router)
+
+
+Hosting: Vercel
+
+
+Styling: Tailwind CSS
+
+
+UI Components: shadcn/ui
+
+
+Icons: lucide-react
+
+
+Language: TypeScript
+
+
+Forms: Server Actions (preferred) + Zod validation
+
+
+Database: Supabase ONLY if dynamic data is required
+
+
+Auth (if dashboard exists): Supabase Auth
+
+
+DO NOT USE:
+Pages Router
+
+
+Firebase
+
+
+Express
+
+
+Heavy CMS platforms
+
+
+Outdated Next patterns (getStaticProps, etc.)
+
+
+
+REQUIRED FOLDER STRUCTURE (MUST MATCH)
+Create this exact structure:
+/app
+/(routes)
+page.tsx
+services
+page.tsx
+[slug]
+page.tsx
+locations
+page.tsx
+[slug]
+page.tsx
+contact
+page.tsx
+about
+page.tsx
+/api
+layout.tsx
+sitemap.ts
+robots.ts
+/components
+/ui
+/layout
+/sections
+/seo
+/lib
+/utils
+/validators
+/seo
+/supabase (ONLY IF ENABLED)
+/styles
+/public
+/images
+/logos
+/config
+site.config.ts
+theme.config.ts
+seo.config.ts
+/themes
+default.ts
+modern.ts
+dark.ts
+
+CONFIG-DRIVEN CONTENT (HARD RULE)
+All editable content MUST live in /config/*.ts.
+No business-specific text inside components.
+Required Config Files
+/config/site.config.ts
+
+ Includes:
+
+
+Business identity + NAP (name/address/phone)
+
+
+Hours
+
+
+Primary CTA + CTA links
+
+
+Services array (title, slug, description, icon, benefits, FAQs)
+
+
+Locations/service-area array (city, state, slug, short blurb)
+
+
+Testimonials (optional)
+
+
+Social links
+
+
+Trust badges
+
+
+Map embed settings
+
+
+Images (logo, hero image, OG image)
+
+
+/config/seo.config.ts
+
+ Includes:
+
+
+Default title/description/keywords
+
+
+Per-page templates (Home, Services index, Service detail, Location pages)
+
+
+JSON-LD schema settings (LocalBusiness + Service + FAQ + Breadcrumb)
+
+
+OpenGraph/Twitter defaults
+
+
+Canonical base URL
+
+
+Noindex toggles (for staging)
+
+
+/config/theme.config.ts
+
+ Contains ONLY:
+
+
+export const themeConfig = { theme: "default" }
+
+Switch theme by editing this ONE value.
+Theme tokens
+Themes in /themes/*.ts provide tokens (radius, shadows, typography scale, container widths, brand color usage patterns) that sections consume.
+
+INFORMATION ARCHITECTURE (SaaS + Local SEO)
+Build pages like a modern marketing site, but structured for local search.
+Must-have routes
+/ Home
+
+
+/services Services index
+
+
+/services/[slug] Service detail pages (generated from config)
+
+
+/locations Service area index
+
+
+/locations/[slug] City/area landing pages (generated from config)
+
+
+/contact Contact + form
+
+
+/about About / credibility
+
+
+Internal linking rules (IMPORTANT)
+Home links to top services + top locations
+
+
+Services index links to all service pages
+
+
+Each service page links to relevant location pages (and vice versa)
+
+
+Each location page links to the top services offered there
+
+
+Use breadcrumbs on service/location pages
+
+
+Local SEO page pattern
+For /services/[slug] and /locations/[slug]:
+Unique H1
+
+
+Benefits + process sections
+
+
+“Why choose us” credibility block
+
+
+FAQs (optional) with FAQ schema
+
+
+Strong CTA above the fold + mid-page + bottom
+
+
+
+CORE UI SECTIONS (SaaS-STYLE CONVERSION)
+Create reusable sections in /components/sections:
+Hero (H1 + subhead + primary CTA + secondary CTA)
+
+
+Social proof strip (reviews, badges)
+
+
+Services grid
+
+
+“How it works” (3 steps)
+
+
+Benefits (icon list)
+
+
+Testimonials (optional)
+
+
+Pricing/estimate teaser (even if not real pricing)
+
+
+Coverage area preview (locations)
+
+
+FAQ accordion
+
+
+Final CTA band
+
+
+Footer (NAP + hours + quick links + socials)
+
+
+Design guidance:
+Rounded-xl cards, soft shadows, subtle hover
+
+
+Neutral base palette with brand accent
+
+
+max-width container, consistent spacing
+
+
+WCAG-friendly contrast and focus states
+
+
+
+SEO REQUIREMENTS (NON-NEGOTIABLE)
+Implement:
+app/layout.tsx metadata defaults pulling from /config/seo.config.ts
+
+
+Dynamic metadata for:
+
+
+Services index
+
+
+Service detail
+
+
+Locations index
+
+
+Location detail
+
+
+OpenGraph + Twitter cards
+
+
+Canonical URLs
+
+
+JSON-LD structured data
+
+
+LocalBusiness schema on Home + Contact
+
+
+Service schema on service pages
+
+
+FAQ schema where FAQs exist
+
+
+Breadcrumb schema on service/location pages
+
+
+app/sitemap.ts generating URLs from config (services + locations)
+
+
+app/robots.ts (block indexing when staging flag enabled)
+
+
+Clean slugs, no query-string routing
+
+
+Also include:
+Image optimization via next/image
+
+
+Accessible heading hierarchy H1 → H2 → H3
+
+
+Semantic landmarks (header/main/footer)
+
+
+
+CONTACT FORM (PRODUCTION QUALITY)
+/contact must include:
+Server Action form handling + Zod validation
+
+
+Success + error states
+
+
+Honeypot field spam protection
+
+
+Optional “preferred contact method”
+
+
+Persist submissions:
+
+
+Use Supabase only if enabled
+
+
+Otherwise store via email-like mock? (If no backend, still keep form functional by returning success and logging server-side; do NOT require a third-party service.)
+
+
+
+SUPABASE (ONLY IF DYNAMIC DATA IS REQUIRED)
+If enabled, add:
+/lib/supabase
+client.ts
+
+
+server.ts
+
+
+queries.ts
+
+
+Include:
+Supabase env var instructions
+
+
+.env.example
+
+
+Typed query helpers
+
+
+Database Tables
+contact_submissions
+
+
+id uuid primary key default gen_random_uuid()
+
+
+name text
+
+
+email text
+
+
+phone text nullable
+
+
+message text
+
+
+source_page text nullable
+
+
+created_at timestamp default now()
+
+
+(Optional) services if user requests DB-driven editing
+
+
+id uuid
+
+
+title text
+
+
+slug text unique
+
+
+description text
+
+
+content jsonb
+
+
+updated_at timestamp
+
+
+RLS Policies
+Public can INSERT contact submissions
+
+
+Only authenticated admin can SELECT
+
+
+Provide a SQL setup script.
+
+ADMIN DASHBOARD (ONLY IF SUPABASE ENABLED + REQUESTED)
+If dashboard is required:
+Protected route: /admin
+
+
+Supabase Auth required
+
+
+View contact submissions
+
+
+If services are DB-driven: CRUD editor
+
+
+Clean shadcn UI
+
+
+
+PERFORMANCE REQUIREMENTS
+Target Lighthouse 90+
+
+
+Minimal client JS
+
+
+Server Components by default
+
+
+Lazy load non-critical sections
+
+
+Use next/font for typography
+
+
+
+FINAL OUTPUT REQUIREMENTS (FOR BOLT)
+Bolt must generate:
+Full working codebase with the exact folder structure
+
+
+No “TODO” placeholders for required features
+
+
+Production-ready architecture
+
+
+README.md with:
+
+
+Overview
+
+
+Tech stack
+
+
+Local dev steps
+
+
+Env vars
+
+
+Supabase setup (if enabled)
+
+
+Deploy to Vercel
+
+
+How to edit /config/site.config.ts
+
+
+How to switch themes with /config/theme.config.ts
+
+
+How to add a new service/location entry (and it auto-creates pages + sitemap)
+
+
+
+DEFAULT ASSUMPTIONS (IF UNSPECIFIED)
+If anything is unclear:
+Build for a typical small local service business
+
+
+Use best-practice conversion layout
+
+
+Add 6–10 example services + 5–10 example locations in config as placeholders
+
+
+Keep copy generic but high quality and editable via config
+
+
+
+OUTPUT FORMAT (IMPORTANT)
+When finished, output:
+Folder tree
+
+
+Key config files (site.config.ts, seo.config.ts, theme.config.ts)
+
+
+Core route files (Home, Services index, Service detail, Locations index, Location detail, Contact)
+
+
+SEO utilities (metadata helpers, schema builders, sitemap, robots)
+
+
+README.md
+
+
+End.
+
