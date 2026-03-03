@@ -6,7 +6,7 @@ import Contact from "./Contact";
 export default function Schedule() {
   return (
     <div className="min-h-screen">
-      <div className="pt-8 pb-4 bg-primary/10 text-center border-b border-primary/20">
+      <div className="mt-20 pt-4 pb-4 bg-primary/10 text-center border-b border-primary/20">
         <p className="text-primary font-medium">You are booking an appointment.</p>
       </div>
       <Contact />
