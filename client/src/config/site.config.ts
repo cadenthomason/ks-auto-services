@@ -71,7 +71,7 @@ export const siteConfig = {
   ],
   locations: [
     {
-      name: "Norman Headquarters",
+      name: "Norman",
       slug: "norman",
       address: "2010 Research Park Blvd, Norman, OK 73069",
       phone: "(405) 573-0221",
