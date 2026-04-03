@@ -30,7 +30,7 @@ export const siteConfig = {
       title: "Engine Diagnostics",
       slug: "engine-diagnostics",
       description: "Advanced computer diagnostics to accurately pinpoint engine issues before they become major problems.",
-      longDescription: "Our state-of-the-art diagnostic equipment interfaces directly with your vehicle's onboard computer systems. We can quickly identify the root cause of check engine lights, performance issues, and reduced fuel economy. Don't guess what's wrong with your vehicle—let our certified technicians find out for sure.",
+      longDescription: "Our technicians interface directly with your vehicle's onboard computer systems to quickly identify the root cause of check engine lights, performance issues, and reduced fuel economy. Don't guess what's wrong with your vehicle—let our experienced team find out for sure.",
       icon: Gauge,
     },
     {
