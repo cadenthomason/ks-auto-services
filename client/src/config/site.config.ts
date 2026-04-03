@@ -4,7 +4,7 @@ export const siteConfig = {
   name: "K & S Auto Services",
   shortName: "K&S Auto",
   phone: "(405) 573-0221",
-  email: "service@kandsauto.com",
+  email: "kswindell4789@gmail.com",
   address: {
     street: "2010 Research Park Blvd",
     city: "Norman",
