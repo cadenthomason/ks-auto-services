@@ -50,8 +50,8 @@ export const siteConfig = {
     {
       title: "Transmission Service",
       slug: "transmission",
-      description: "Fluid exchanges, clutch repairs, and complete transmission diagnostics and rebuilding.",
-      longDescription: "Transmission issues can be daunting, but early intervention saves money. We provide routine fluid and filter changes to extend transmission life, as well as complex diagnostics, seal replacements, and complete rebuilds for both automatic and manual transmissions.",
+      description: "Fluid exchanges, clutch repairs, transmission diagnostics, rebuilds, and full replacement services.",
+      longDescription: "Transmission issues can be daunting, but early intervention saves money. We provide routine fluid and filter changes to extend transmission life, as well as complex diagnostics, seal replacements, and clutch repairs. Our shop specializes in Manual & Automatic Transmission Rebuilds — restoring your existing transmission to factory performance — as well as full Transmission Replacement Services when a rebuild isn't the right solution. Whether it's a simple service interval or a complete overhaul, we have you covered.",
       icon: Car,
     },
     {
