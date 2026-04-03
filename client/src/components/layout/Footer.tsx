@@ -14,7 +14,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-6">
             <Link href="/" className="flex items-center">
-              <img src={logoImg} alt={siteConfig.name} className="h-12 w-auto object-contain" />
+              <img src={logoImg} alt={siteConfig.name} className="h-12 w-auto object-contain mix-blend-screen" />
             </Link>
             <p className="text-zinc-400 text-sm leading-relaxed">
               Premium automotive repair and maintenance in Norman, Oklahoma. Honest diagnostics, transparent pricing, and master technicians.
