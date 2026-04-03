@@ -57,8 +57,8 @@ export const siteConfig = {
     {
       title: "Electrical Systems",
       slug: "electrical",
-      description: "Battery testing, alternator replacement, and complex wiring issue resolution.",
-      longDescription: "Modern vehicles rely heavily on complex electrical systems. Our technicians are trained to track down parasitic draws, replace failing alternators and starters, test batteries, and repair intricate wiring harness issues that cause intermittent failures.",
+      description: "Battery testing, alternator replacement, and electrical system diagnostics.",
+      longDescription: "Modern vehicles rely heavily on complex electrical systems. Our technicians are trained to track down parasitic draws, replace failing alternators and starters, and test batteries to keep your vehicle running reliably.",
       icon: Zap,
     },
     {
