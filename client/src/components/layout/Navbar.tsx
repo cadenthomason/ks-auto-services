@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site.config";
 import { Phone, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
-import logoImg from "@assets/Gemini_Generated_Image_wxla3nwxla3nwxla_1775185726489.png";
+import logoImg from "@assets/Gemini_Generated_Image_tdvdq1tdvdq1tdvd_1775186012438.png";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -38,7 +38,7 @@ export function Navbar() {
             <img
               src={logoImg}
               alt={siteConfig.name}
-              className="h-12 w-auto object-contain"
+              className="h-12 w-auto object-contain mix-blend-screen"
             />
           </Link>
 
@@ -92,7 +92,7 @@ export function Navbar() {
           >
             <div className="flex flex-col h-full p-6">
               <div className="flex justify-between items-center mb-12">
-                <img src={logoImg} alt={siteConfig.name} className="h-10 w-auto object-contain" />
+                <img src={logoImg} alt={siteConfig.name} className="h-10 w-auto object-contain mix-blend-screen" />
                 <button onClick={() => setMobileMenuOpen(false)} className="text-zinc-400 hover:text-white">
                   <X className="w-8 h-8" />
                 </button>

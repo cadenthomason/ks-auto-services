@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { siteConfig } from "@/config/site.config";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
-import logoImg from "@assets/Gemini_Generated_Image_wxla3nwxla3nwxla_1775185726489.png";
+import logoImg from "@assets/Gemini_Generated_Image_tdvdq1tdvdq1tdvd_1775186012438.png";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -14,7 +14,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-6">
             <Link href="/" className="flex items-center">
-              <img src={logoImg} alt={siteConfig.name} className="h-12 w-auto object-contain" />
+              <img src={logoImg} alt={siteConfig.name} className="h-12 w-auto object-contain mix-blend-screen" />
             </Link>
             <p className="text-zinc-400 text-sm leading-relaxed">
               Premium automotive repair and maintenance in Norman, Oklahoma. Honest diagnostics, transparent pricing, and master technicians.
