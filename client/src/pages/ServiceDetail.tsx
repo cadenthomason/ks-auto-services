@@ -56,7 +56,6 @@ export default function ServiceDetail() {
             <ul className="space-y-4 not-prose">
               {[
                 "Experienced technicians with years of hands-on expertise",
-                "State-of-the-art diagnostic equipment",
                 "OEM or premium aftermarket parts used exclusively",
                 "Transparent pricing with no hidden fees",
                 "Standard warranty on parts and labor"
