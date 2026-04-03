@@ -2,6 +2,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { siteConfig } from "@/config/site.config";
 import { CheckCircle2 } from "lucide-react";
 import { CTASection } from "@/components/sections/CTASection";
+import logoImg from "@assets/Gemini_Generated_Image_tdvdq1tdvdq1tdvd_1775186012438.png";
 
 export default function About() {
   return (
@@ -16,6 +17,13 @@ export default function About() {
       <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div>
+            <div className="mb-8">
+              <img
+                src={logoImg}
+                alt={siteConfig.name}
+                className="h-16 w-auto object-contain mix-blend-screen"
+              />
+            </div>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-6">
               Not Just Mechanics. <br/><span className="text-primary">Automotive Problem Solvers.</span>
             </h2>
