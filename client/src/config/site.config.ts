@@ -36,7 +36,7 @@ export const siteConfig = {
     {
       title: "Brake Repair",
       slug: "brake-repair",
-      description: "Comprehensive brake inspections, pad replacement, rotor resurfacing, and fluid flushes.",
+      description: "Comprehensive brake inspections, pad replacement, and rotor resurfacing.",
       longDescription: "Your brakes are your vehicle's most critical safety feature. We offer complete brake system services including pad and shoe replacement, rotor machining or replacement, caliper repair, and hydraulic system bleeding. If your brakes are squeaking, grinding, or feeling soft, bring your car to K&S immediately.",
       icon: ShieldCheck,
     },
