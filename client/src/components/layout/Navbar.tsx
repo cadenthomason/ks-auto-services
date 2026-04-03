@@ -63,11 +63,12 @@ export function Navbar() {
               <Phone className="w-4 h-4 text-primary" />
               {siteConfig.phone}
             </a>
-            <Link href="/schedule">
-              <Button className="bg-primary hover:bg-primary/90 text-white font-semibold shadow-lg shadow-primary/20">
-                Schedule Service
+            <a href={`tel:${siteConfig.phone.replace(/[^0-9]/g, '')}`}>
+              <Button className="bg-primary text-primary-foreground font-semibold shadow-lg shadow-primary/20">
+                <Phone className="w-4 h-4 mr-2" />
+                Call to Schedule
               </Button>
-            </Link>
+            </a>
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -116,11 +117,12 @@ export function Navbar() {
                   <Phone className="w-5 h-5 text-primary" />
                   Call {siteConfig.phone}
                 </a>
-                <Link href="/schedule" onClick={() => setMobileMenuOpen(false)}>
-                  <Button className="w-full py-6 text-lg bg-primary hover:bg-primary/90">
-                    Schedule Appointment
+                <a href={`tel:${siteConfig.phone.replace(/[^0-9]/g, '')}`} onClick={() => setMobileMenuOpen(false)}>
+                  <Button className="w-full py-6 text-lg bg-primary text-primary-foreground">
+                    <Phone className="w-5 h-5 mr-2" />
+                    Call to Schedule
                   </Button>
-                </Link>
+                </a>
               </div>
             </div>
           </motion.div>

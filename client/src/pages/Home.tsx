@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { siteConfig } from "@/config/site.config";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Star, Shield, Clock, Gavel, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Star, Shield, Clock, Gavel, CheckCircle2, Phone } from "lucide-react";
 import { CTASection } from "@/components/sections/CTASection";
 import { motion } from "framer-motion";
 
@@ -44,11 +44,12 @@ export default function Home() {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/schedule">
-                  <Button size="lg" className="h-14 px-8 text-lg bg-primary hover:bg-primary/90 text-white shadow-lg shadow-primary/25 hover:-translate-y-0.5 transition-transform">
-                    Schedule Service
+                <a href={`tel:${siteConfig.phone.replace(/[^0-9]/g, '')}`}>
+                  <Button size="lg" className="h-14 px-8 text-lg bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:-translate-y-0.5 transition-transform">
+                    <Phone className="w-5 h-5 mr-2" />
+                    Call to Schedule
                   </Button>
-                </Link>
+                </a>
                 <Link href="/services">
                   <Button size="lg" variant="outline" className="h-14 px-8 text-lg border-white/20 text-white hover:bg-white/10 hover:-translate-y-0.5 transition-transform backdrop-blur-sm">
                     View All Services
@@ -150,7 +151,7 @@ export default function Home() {
             <div className="hidden md:block absolute top-12 left-[15%] right-[15%] h-0.5 bg-gradient-to-r from-transparent via-primary/50 to-transparent" />
             
             {[
-              { step: "01", title: "Schedule", desc: "Book online or call us to set up a convenient time." },
+              { step: "01", title: "Call Us", desc: "Give us a call and we'll set up a convenient appointment time." },
               { step: "02", title: "Diagnose", desc: "We inspect your vehicle and provide a transparent quote." },
               { step: "03", title: "Repair", desc: "We fix it right the first time and get you back on the road." }
             ].map((item, i) => (
