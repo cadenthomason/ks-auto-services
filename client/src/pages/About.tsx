@@ -32,7 +32,7 @@ export default function About() {
             </div>
             
             <div className="mt-10 grid grid-cols-2 gap-4">
-              {['ASE Certified', 'Latest Technology', 'Honest Pricing', 'Fast Turnaround'].map(item => (
+              {['Experienced Technicians', 'Latest Technology', 'Honest Pricing', 'Fast Turnaround'].map(item => (
                 <div key={item} className="flex items-center text-white font-medium">
                   <CheckCircle2 className="w-5 h-5 text-primary mr-3" />
                   {item}

@@ -66,7 +66,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { icon: Shield, title: "Honest Pricing", desc: "No hidden fees, ever." },
-              { icon: Gavel, title: "ASE Certified", desc: "Expert technicians." },
+              { icon: Gavel, title: "Expert Technicians", desc: "Years of experience." },
               { icon: Clock, title: "Fast Turnaround", desc: "Get back on the road." }
             ].map((benefit, i) => (
               <motion.div 

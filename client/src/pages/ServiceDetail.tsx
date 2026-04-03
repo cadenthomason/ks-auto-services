@@ -55,7 +55,7 @@ export default function ServiceDetail() {
             <h3 className="text-2xl font-display font-bold text-white mb-6 mt-0">Why Choose Us for {service.title}?</h3>
             <ul className="space-y-4 not-prose">
               {[
-                "ASE Certified Technicians with years of experience",
+                "Experienced technicians with years of hands-on expertise",
                 "State-of-the-art diagnostic equipment",
                 "OEM or premium aftermarket parts used exclusively",
                 "Transparent pricing with no hidden fees",
