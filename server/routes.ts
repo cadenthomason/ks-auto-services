@@ -13,7 +13,11 @@ export async function registerRoutes(
     try {
       const input = api.contact.create.input.parse(req.body);
       const message = await storage.createContactMessage(input);
-      res.status(201).json(message);
+      if (!message) {
+        return res.status(500).json({ message: "Failed to save message" });
+      }
+      // Return only non-PII fields to avoid logging sensitive data
+      res.status(201).json({ id: message.id, createdAt: message.createdAt });
     } catch (err) {
       if (err instanceof z.ZodError) {
         return res.status(400).json({
