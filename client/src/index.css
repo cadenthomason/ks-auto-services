@@ -19,9 +19,9 @@
     --popover: 240 10% 6%;
     --popover-foreground: 0 0% 98%;
 
-    /* Automotive Red */
-    --primary: 0 84% 60%;
-    --primary-foreground: 0 0% 100%;
+    /* K&S Brand Yellow/Gold */
+    --primary: 46 97% 52%;
+    --primary-foreground: 0 0% 5%;
 
     --secondary: 240 10% 12%;
     --secondary-foreground: 0 0% 98%;
@@ -29,15 +29,15 @@
     --muted: 240 10% 12%;
     --muted-foreground: 240 5% 65%;
 
-    --accent: 0 84% 60%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 46 97% 52%;
+    --accent-foreground: 0 0% 5%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 98%;
 
     --border: 240 10% 15%;
     --input: 240 10% 15%;
-    --ring: 0 84% 60%;
+    --ring: 46 97% 52%;
 
     --radius: 0.5rem;
   }

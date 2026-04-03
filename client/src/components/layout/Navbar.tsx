@@ -1,9 +1,10 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import { siteConfig } from "@/config/site.config";
-import { Phone, Menu, X, Wrench } from "lucide-react";
+import { Phone, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
+import logoImg from "@assets/ks_SIGN_(002)_1775184620128.jpg";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -33,13 +34,12 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="bg-primary p-2 rounded-lg group-hover:bg-primary/90 transition-colors">
-              <Wrench className="w-6 h-6 text-white" />
-            </div>
-            <span className="font-display font-bold text-2xl tracking-tight text-white">
-              {siteConfig.shortName}
-            </span>
+          <Link href="/" className="flex items-center">
+            <img
+              src={logoImg}
+              alt={siteConfig.name}
+              className="h-12 w-auto object-contain"
+            />
           </Link>
 
           {/* Desktop Nav */}
@@ -92,7 +92,7 @@ export function Navbar() {
           >
             <div className="flex flex-col h-full p-6">
               <div className="flex justify-between items-center mb-12">
-                <span className="font-display font-bold text-2xl text-white">Menu</span>
+                <img src={logoImg} alt={siteConfig.name} className="h-10 w-auto object-contain" />
                 <button onClick={() => setMobileMenuOpen(false)} className="text-zinc-400 hover:text-white">
                   <X className="w-8 h-8" />
                 </button>

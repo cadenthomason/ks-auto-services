@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { siteConfig } from "@/config/site.config";
-import { Wrench, MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import logoImg from "@assets/ks_SIGN_(002)_1775184620128.jpg";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,13 +13,8 @@ export function Footer() {
           
           {/* Brand */}
           <div className="space-y-6">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="bg-primary p-1.5 rounded-md">
-                <Wrench className="w-5 h-5 text-white" />
-              </div>
-              <span className="font-display font-bold text-xl text-white">
-                {siteConfig.name}
-              </span>
+            <Link href="/" className="flex items-center">
+              <img src={logoImg} alt={siteConfig.name} className="h-12 w-auto object-contain" />
             </Link>
             <p className="text-zinc-400 text-sm leading-relaxed">
               Premium automotive repair and maintenance in Norman, Oklahoma. Honest diagnostics, transparent pricing, and master technicians.
