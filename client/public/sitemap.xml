@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Core Pages -->
+  <url>
+    <loc>https://kands-auto-service.com/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/about</loc>
+    <lastmod>2026-04-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/contact</loc>
+    <lastmod>2026-04-10</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Service Hub Pages -->
+  <url>
+    <loc>https://kands-auto-service.com/auto-repair-shop</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/car-maintenance-services</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/exhaust-services</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- High-Intent Service Pages (MOST IMPORTANT FOR SEO) -->
+  <url>
+    <loc>https://kands-auto-service.com/brake-service-and-repair</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/oil-change</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/steering-and-suspension</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/battery-replacement</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/alternator-and-starter-repair</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/air-conditioning-service-and-repair</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/exhaust-repair</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Supporting Pages -->
+  <url>
+    <loc>https://kands-auto-service.com/faqs</loc>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://kands-auto-service.com/reviews</loc>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
