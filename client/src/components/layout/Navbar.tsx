@@ -4,7 +4,7 @@ import { siteConfig } from "@/config/site.config";
 import { Phone, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
-import logoImg from "@assets/Gemini_Generated_Image_tdvdq1tdvdq1tdvd_1775186012438.png";
+import logoImg from "@assets/ks_logo_fixed.png";
 
 export function Navbar() {
   const [location] = useLocation();
