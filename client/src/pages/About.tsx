@@ -2,7 +2,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { siteConfig } from "@/config/site.config";
 import { CheckCircle2 } from "lucide-react";
 import { CTASection } from "@/components/sections/CTASection";
-import logoImg from "@assets/Gemini_Generated_Image_tdvdq1tdvdq1tdvd_1775186012438.png";
+import logoImg from "@assets/ks_SIGN_(002)_1775848281465.jpg";
 
 export default function About() {
   return (

@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { siteConfig } from "@/config/site.config";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
-import logoImg from "@assets/Gemini_Generated_Image_tdvdq1tdvdq1tdvd_1775186012438.png";
+import logoImg from "@assets/ks_SIGN_(002)_1775848281465.jpg";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
